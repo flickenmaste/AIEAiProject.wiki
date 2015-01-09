@@ -5,4 +5,4 @@ Links:
 
 [Proposed Simulation](https://github.com/flickenmaste/AIEAiProject/wiki/Proposed-Simulation)
 
-[https://github.com/flickenmaste/AIEAiProject/wiki/Steering-Behaviors](Steering Behaviors)
+[Steering Behaviors](https://github.com/flickenmaste/AIEAiProject/wiki/Steering-Behaviors)
