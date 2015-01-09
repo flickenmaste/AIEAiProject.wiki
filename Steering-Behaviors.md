@@ -10,9 +10,9 @@
 **Arrive**
 
     float range = (0.5f * 0.5f);
-		float range2 = (3.0f * 3.0f);
-		float distance = glm::distance2(position, Pos2->position);
-		if (distance <= range2)
-			speed = 2.5f;
-		else
-			speed = 5.0f;
+    float range2 = (3.0f * 3.0f);
+    float distance = glm::distance2(position, Pos2->position);
+    if (distance <= range2)
+        speed = 2.5f;
+    else
+	speed = 5.0f;
