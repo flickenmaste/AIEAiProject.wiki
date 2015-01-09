@@ -2,4 +2,5 @@ AIE AI Project Documentation.
 
 
 Links:
-Proposed Simulation
+
+[Proposed Simulation](https://github.com/flickenmaste/AIEAiProject/wiki/Proposed-Simulation)
